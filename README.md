@@ -44,7 +44,7 @@ All models used `class_weight='balanced'` to account for class imbalance in the 
 | Decision Tree | _0.639_ | _0.558_ |
 | Random Forest | _0.794_ | _0.841_ |
 
-**Best model:** _fill in (model name + F1-score)_
+**Best model:** _(Randon Forest + 0.841)_
 
 The tuned Random Forest's feature importances highlighted `Customer service calls`, `Total day charge`, `Total day minutes`, and `International plan` as the strongest predictors of churn.
 
