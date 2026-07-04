@@ -76,7 +76,7 @@ All plots are saved in the `plots/` folder:
 ## How to Run
 1. Clone the repository:
    ```
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/OFILWE560/Predictive-Modelling
    cd <your-repo>
    ```
 2. Install dependencies:
